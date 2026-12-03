@@ -1,0 +1,831 @@
+soc_code,occupation,family_code,employment,median_annual_wage,exposure_beta,job_zone,analysis_status
+11-1011,Chief Executives,11,204350,213990.0,0.35,5.0,eligible
+11-1021,General and Operations Managers,11,3503020,105770.0,0.3846153846153846,4.0,eligible
+11-2011,Advertising and Promotions Managers,11,21470,133660.0,0.5465116279069767,4.0,eligible
+11-2021,Marketing Managers,11,395240,166790.0,0.578125,4.0,eligible
+11-2022,Sales Managers,11,637080,148270.0,0.4833333333333333,4.0,eligible
+11-2032,Public Relations Managers,11,74850,146910.0,0.5750000000000001,4.0,eligible
+11-2033,Fundraising Managers,11,38810,125470.0,0.5,4.0,eligible
+11-3012,Administrative Services Managers,11,263960,114130.0,0.5,3.0,eligible
+11-3013,Facilities Managers,11,156180,106660.0,0.2727272727272727,3.0,eligible
+11-3021,Computer and Information Systems Managers,11,670570,175140.0,0.5606060606060607,4.0,eligible
+11-3031,Financial Managers,11,841710,166570.0,0.4259259259259259,4.0,eligible
+11-3051,Industrial Production Managers,11,246250,126060.0,0.3484848484848485,4.0,eligible
+11-3061,Purchasing Managers,11,84320,148080.0,0.4714285714285714,4.0,eligible
+11-3071,"Transportation, Storage, and Distribution Managers",11,221180,107230.0,0.4732142857142857,4.0,eligible
+11-3111,Compensation and Benefits Managers,11,22940,149230.0,0.4605263157894737,4.0,eligible
+11-3121,Human Resources Managers,11,220660,149280.0,0.45,4.0,eligible
+11-3131,Training and Development Managers,11,48050,133000.0,0.4772727272727273,4.0,eligible
+11-9013,"Farmers, Ranchers, and Other Agricultural Managers",11,6500,89900.0,0.2448979591836734,4.0,eligible
+11-9021,Construction Managers,11,380360,114990.0,0.4,4.0,eligible
+11-9031,"Education and Childcare Administrators, Preschool and Daycare",11,73660,59300.0,0.515625,4.0,eligible
+11-9032,"Education Administrators, Kindergarten through Secondary",11,328330,105870.0,0.4545454545454545,5.0,eligible
+11-9033,"Education Administrators, Postsecondary",11,180470,104590.0,0.475609756097561,5.0,eligible
+11-9039,"Education Administrators, All Other",11,55130,95200.0,,,no_exact_exposure
+11-9041,Architectural and Engineering Managers,11,220260,171270.0,0.3857142857142857,5.0,eligible
+11-9051,Food Service Managers,11,238430,69390.0,0.3958333333333333,2.0,eligible
+11-9071,Gambling Managers,11,5030,93220.0,0.4852941176470588,2.0,eligible
+11-9072,"Entertainment and Recreation Managers, Except Gambling",11,37980,79520.0,0.3823529411764705,4.0,eligible
+11-9081,Lodging Managers,11,42620,69250.0,0.3804347826086956,4.0,eligible
+11-9111,Medical and Health Services Managers,11,597080,123860.0,0.3714285714285714,4.0,eligible
+11-9121,Natural Sciences Managers,11,108690,167220.0,0.5666666666666667,5.0,eligible
+11-9131,Postmasters and Mail Superintendents,11,13810,96660.0,0.4523809523809523,2.0,eligible
+11-9141,"Property, Real Estate, and Community Association Managers",11,311180,69990.0,0.4318181818181818,4.0,eligible
+11-9151,Social and Community Service Managers,11,209330,80390.0,0.4464285714285714,4.0,eligible
+11-9161,Emergency Management Directors,11,13500,93330.0,0.6,4.0,eligible
+11-9171,Funeral Home Managers,11,13910,78790.0,0.5357142857142857,3.0,eligible
+11-9179,"Personal Service Managers, All Other",11,10450,69770.0,,,no_exact_exposure
+11-9199,"Managers, All Other",11,622190,141900.0,,,no_exact_exposure
+13-1011,"Agents and Business Managers of Artists, Performers, and Athletes",13,12620,82890.0,0.3695652173913043,4.0,eligible
+13-1020,Buyers and Purchasing Agents,13,491430,77710.0,,,no_exact_exposure
+13-1031,"Claims Adjusters, Examiners, and Investigators",13,324230,78000.0,0.49,4.0,eligible
+13-1032,"Insurance Appraisers, Auto Damage",13,11560,78240.0,0.5,3.0,eligible
+13-1041,Compliance Officers,13,417070,80730.0,0.6136363636363636,4.0,eligible
+13-1051,Cost Estimators,13,224220,78740.0,0.4807692307692308,4.0,eligible
+13-1071,Human Resources Specialists,13,912430,75940.0,0.5888888888888889,4.0,eligible
+13-1074,Farm Labor Contractors,13,310,58460.0,0.0,2.0,eligible
+13-1075,Labor Relations Specialists,13,64810,95420.0,0.4433962264150943,4.0,eligible
+13-1081,Logisticians,13,251040,82320.0,0.4545454545454546,4.0,eligible
+13-1082,Project Management Specialists,13,1066670,102320.0,0.4,4.0,eligible
+13-1111,Management Analysts,13,898280,101860.0,0.5,4.0,eligible
+13-1121,"Meeting, Convention, and Event Planners",13,142860,61160.0,0.3648648648648649,4.0,eligible
+13-1131,Fundraisers,13,111040,72550.0,0.4903846153846154,4.0,eligible
+13-1141,"Compensation, Benefits, and Job Analysis Specialists",13,112380,78210.0,0.4736842105263157,4.0,eligible
+13-1151,Training and Development Specialists,13,458300,69280.0,0.5921052631578947,4.0,eligible
+13-1161,Market Research Analysts and Marketing Specialists,13,899580,78760.0,0.576923076923077,4.0,eligible
+13-1199,"Business Operations Specialists, All Other",13,1087090,83050.0,,,no_exact_exposure
+13-2011,Accountants and Auditors,13,1449500,83680.0,0.52,4.0,eligible
+13-2020,Property Appraisers and Assessors,13,57070,67960.0,,,no_exact_exposure
+13-2031,Budget Analysts,13,47160,91640.0,0.64,4.0,eligible
+13-2041,Credit Analysts,13,64390,83510.0,0.5555555555555556,4.0,eligible
+13-2051,Financial and Investment Analysts,13,361980,102740.0,0.5,4.0,eligible
+13-2052,Personal Financial Advisors,13,266800,105070.0,0.6710526315789473,4.0,eligible
+13-2053,Insurance Underwriters,13,105420,81370.0,0.5,4.0,eligible
+13-2054,Financial Risk Specialists,13,63850,117330.0,0.5833333333333334,4.0,eligible
+13-2061,Financial Examiners,13,67830,94160.0,0.5757575757575758,4.0,eligible
+13-2071,Credit Counselors,13,27770,52230.0,0.6931818181818182,4.0,eligible
+13-2072,Loan Officers,13,274330,76690.0,0.6477272727272727,4.0,eligible
+13-2081,"Tax Examiners and Collectors, and Revenue Agents",13,56610,62370.0,0.6774193548387096,3.0,eligible
+13-2082,Tax Preparers,13,76480,54920.0,0.625,3.0,eligible
+13-2099,"Financial Specialists, All Other",13,132130,81100.0,,,no_exact_exposure
+15-1211,Computer Systems Analysts,15,519530,105850.0,0.4705882352941176,3.0,eligible
+15-1212,Information Security Analysts,15,190650,129180.0,0.5434782608695652,4.0,eligible
+15-1221,Computer and Information Research Scientists,15,37200,140300.0,0.5,5.0,eligible
+15-1231,Computer Network Support Specialists,15,146190,76220.0,0.5384615384615385,4.0,eligible
+15-1232,Computer User Support Specialists,15,717190,61860.0,0.6666666666666666,3.0,eligible
+15-1241,Computer Network Architects,15,179740,134050.0,0.5546875,4.0,eligible
+15-1242,Database Administrators,15,69990,104620.0,0.5967741935483871,4.0,eligible
+15-1243,Database Architects,15,67140,139500.0,0.5975609756097561,4.0,eligible
+15-1244,Network and Computer Systems Administrators,15,314340,99130.0,0.5135135135135136,4.0,eligible
+15-1251,Computer Programmers,15,92230,100390.0,0.6833333333333333,4.0,eligible
+15-1252,Software Developers,15,1687890,135980.0,0.4473684210526315,4.0,eligible
+15-1253,Software Quality Assurance Analysts and Testers,15,186740,104300.0,0.6140350877192982,4.0,eligible
+15-1254,Web Developers,15,70190,92650.0,0.6346153846153847,3.0,eligible
+15-1255,Web and Digital Interface Designers,15,113330,104000.0,0.6833333333333333,4.0,eligible
+15-1299,"Computer Occupations, All Other",15,435370,116580.0,,,no_exact_exposure
+15-2011,Actuaries,15,26670,130000.0,0.537037037037037,4.0,eligible
+15-2021,Mathematicians,15,2030,126710.0,0.6904761904761905,5.0,eligible
+15-2031,Operations Research Analysts,15,108510,88940.0,0.6290322580645161,5.0,eligible
+15-2041,Statisticians,15,29030,105650.0,0.7105263157894737,5.0,eligible
+15-2051,Data Scientists,15,262440,120230.0,0.59375,4.0,eligible
+15-2099,"Mathematical Science Occupations, All Other",15,3720,81490.0,,,no_exact_exposure
+17-1011,"Architects, Except Landscape and Naval",17,106770,99280.0,0.4302325581395348,5.0,eligible
+17-1012,Landscape Architects,17,19600,79870.0,0.3684210526315789,4.0,eligible
+17-1021,Cartographers and Photogrammetrists,17,14260,81390.0,0.46,4.0,eligible
+17-1022,Surveyors,17,50830,75440.0,0.4333333333333333,4.0,eligible
+17-2011,Aerospace Engineers,17,67710,134960.0,0.5178571428571428,4.0,eligible
+17-2021,Agricultural Engineers,17,1480,98590.0,0.3333333333333333,4.0,eligible
+17-2031,Bioengineers and Biomedical Engineers,17,23480,109370.0,0.5384615384615384,4.0,eligible
+17-2041,Chemical Engineers,17,21070,125040.0,0.3461538461538461,4.0,eligible
+17-2051,Civil Engineers,17,367840,100840.0,0.375,4.0,eligible
+17-2061,Computer Hardware Engineers,17,76660,161740.0,0.3181818181818182,4.0,eligible
+17-2071,Electrical Engineers,17,198750,120630.0,0.40625,4.0,eligible
+17-2072,"Electronics Engineers, Except Computer",17,96900,130220.0,0.5147058823529411,4.0,eligible
+17-2081,Environmental Engineers,17,38340,107110.0,0.5,4.0,eligible
+17-2111,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",17,21450,115160.0,0.52,4.0,eligible
+17-2112,Industrial Engineers,17,365740,102440.0,0.6052631578947368,4.0,eligible
+17-2121,Marine Engineers and Naval Architects,17,8250,112230.0,0.4035087719298245,4.0,eligible
+17-2131,Materials Engineers,17,22770,112860.0,0.3170731707317073,4.0,eligible
+17-2141,Mechanical Engineers,17,296810,104110.0,0.3720930232558139,4.0,eligible
+17-2151,"Mining and Geological Engineers, Including Mining Safety Engineers",17,6080,106220.0,0.5,4.0,eligible
+17-2161,Nuclear Engineers,17,15280,133970.0,0.475,4.0,eligible
+17-2171,Petroleum Engineers,17,18060,144910.0,0.4305555555555555,4.0,eligible
+17-2199,"Engineers, All Other",17,154070,122930.0,,,no_exact_exposure
+17-3011,Architectural and Civil Drafters,17,103700,66150.0,0.52,3.0,eligible
+17-3012,Electrical and Electronics Drafters,17,17920,76870.0,0.4893617021276595,3.0,eligible
+17-3013,Mechanical Drafters,17,39960,71550.0,0.4655172413793103,3.0,eligible
+17-3019,"Drafters, All Other",17,14470,63520.0,,,no_exact_exposure
+17-3021,Aerospace Engineering and Operations Technologists and Technicians,17,11280,82890.0,0.225,3.0,eligible
+17-3022,Civil Engineering Technologists and Technicians,17,68520,64950.0,0.4772727272727273,3.0,eligible
+17-3023,Electrical and Electronic Engineering Technologists and Technicians,17,95130,78190.0,0.330188679245283,3.0,eligible
+17-3024,Electro-Mechanical and Mechatronics Technologists and Technicians,17,15520,73900.0,0.2317073170731707,3.0,eligible
+17-3025,Environmental Engineering Technologists and Technicians,17,12190,59920.0,0.4342105263157894,4.0,eligible
+17-3026,Industrial Engineering Technologists and Technicians,17,75570,66120.0,0.375,3.0,eligible
+17-3027,Mechanical Engineering Technologists and Technicians,17,36190,74510.0,0.4081632653061224,3.0,eligible
+17-3028,Calibration Technologists and Technicians,17,16540,67820.0,0.2666666666666666,3.0,eligible
+17-3029,"Engineering Technologists and Technicians, Except Drafters, All Other",17,59930,78350.0,,,no_exact_exposure
+17-3031,Surveying and Mapping Technicians,17,58010,54240.0,0.5106382978723404,3.0,eligible
+19-1011,Animal Scientists,19,3100,68940.0,0.84375,5.0,eligible
+19-1012,Food Scientists and Technologists,19,13060,88720.0,0.5,4.0,eligible
+19-1013,Soil and Plant Scientists,19,15730,78850.0,0.6304347826086957,5.0,eligible
+19-1021,Biochemists and Biophysicists,19,33830,127410.0,0.4431818181818182,5.0,eligible
+19-1022,Microbiologists,19,18940,87990.0,0.3125,4.0,eligible
+19-1023,Zoologists and Wildlife Biologists,19,18120,76780.0,0.5238095238095237,4.0,eligible
+19-1029,"Biological Scientists, All Other",19,55850,98920.0,,,no_exact_exposure
+19-1031,Conservation Scientists,19,25950,73010.0,0.5508474576271186,4.0,eligible
+19-1032,Foresters,19,10430,76400.0,0.3676470588235294,4.0,eligible
+19-1041,Epidemiologists,19,12090,87220.0,0.5576923076923077,5.0,eligible
+19-1042,"Medical Scientists, Except Epidemiologists",19,172340,103410.0,0.5681818181818182,5.0,eligible
+19-1099,"Life Scientists, All Other",19,7460,93750.0,,,no_exact_exposure
+19-2011,Astronomers,19,2120,128820.0,0.421875,5.0,eligible
+19-2012,Physicists,19,20430,172250.0,0.6363636363636364,5.0,eligible
+19-2021,Atmospheric and Space Scientists,19,10000,99070.0,0.6086956521739131,4.0,eligible
+19-2031,Chemists,19,82770,91240.0,0.4,4.0,eligible
+19-2032,Materials Scientists,19,8470,117790.0,0.5172413793103449,4.0,eligible
+19-2041,"Environmental Scientists and Specialists, Including Health",19,89250,82220.0,0.7258064516129032,4.0,eligible
+19-2042,"Geoscientists, Except Hydrologists and Geographers",19,23470,101920.0,0.4777777777777778,5.0,eligible
+19-2043,Hydrologists,19,5850,96600.0,0.53125,5.0,eligible
+19-2099,"Physical Scientists, All Other",19,22300,122570.0,,,no_exact_exposure
+19-3011,Economists,19,17790,124720.0,0.4583333333333333,5.0,eligible
+19-3022,Survey Researchers,19,8290,69460.0,0.84375,5.0,eligible
+19-3032,Industrial-Organizational Psychologists,19,790,193950.0,0.5888888888888889,5.0,eligible
+19-3033,Clinical and Counseling Psychologists,19,75990,100580.0,0.5092592592592592,5.0,eligible
+19-3034,School Psychologists,19,63940,95990.0,0.5810810810810811,5.0,eligible
+19-3039,"Psychologists, All Other",19,18820,110840.0,,,no_exact_exposure
+19-3041,Sociologists,19,2260,106030.0,0.6153846153846154,5.0,eligible
+19-3051,Urban and Regional Planners,19,44230,89320.0,0.5795454545454546,5.0,eligible
+19-3091,Anthropologists and Archeologists,19,8990,70770.0,0.5172413793103449,5.0,eligible
+19-3092,Geographers,19,1400,102040.0,0.375,4.0,eligible
+19-3093,Historians,19,3450,76750.0,0.5,5.0,eligible
+19-3094,Political Scientists,19,5540,142080.0,0.5416666666666666,5.0,eligible
+19-3099,"Social Scientists and Related Workers, All Other",19,37100,101110.0,,,no_exact_exposure
+19-4012,Agricultural Technicians,19,15130,49630.0,0.1666666666666666,3.0,eligible
+19-4013,Food Science Technicians,19,14600,52130.0,0.2857142857142857,3.0,eligible
+19-4021,Biological Technicians,19,69620,57510.0,0.2666666666666666,4.0,eligible
+19-4031,Chemical Technicians,19,57540,60390.0,0.3928571428571428,3.0,eligible
+19-4042,"Environmental Science and Protection Technicians, Including Health",19,34670,55090.0,0.4222222222222222,4.0,eligible
+19-4043,"Geological Technicians, Except Hydrologic Technicians",19,6980,53350.0,0.3048780487804878,4.0,eligible
+19-4044,Hydrologic Technicians,19,2840,64790.0,0.53125,3.0,eligible
+19-4051,Nuclear Technicians,19,6470,110240.0,0.25,3.0,eligible
+19-4061,Social Science Research Assistants,19,30640,61990.0,0.6212121212121212,4.0,eligible
+19-4071,Forest and Conservation Technicians,19,30410,54560.0,0.3269230769230769,3.0,eligible
+19-4092,Forensic Science Technicians,19,19120,72060.0,0.1935483870967742,3.0,eligible
+19-4099,"Life, Physical, and Social Science Technicians, All Other",19,73910,62280.0,,,no_exact_exposure
+19-5011,Occupational Health and Safety Specialists,19,140610,90150.0,0.3571428571428571,4.0,eligible
+19-5012,Occupational Health and Safety Technicians,19,30590,61560.0,0.4166666666666666,3.0,eligible
+21-1012,"Educational, Guidance, and Career Counselors and Advisors",21,353310,64330.0,0.3245614035087719,5.0,eligible
+21-1013,Marriage and Family Therapists,21,66740,66940.0,0.2777777777777778,5.0,eligible
+21-1015,Rehabilitation Counselors,21,94740,46850.0,0.4677419354838709,4.0,eligible
+21-1018,"Substance Abuse, Behavioral Disorder, and Mental Health Counselors",21,491930,59350.0,,,no_exact_exposure
+21-1019,"Counselors, All Other",21,28580,50860.0,,,no_exact_exposure
+21-1021,"Child, Family, and School Social Workers",21,392550,59550.0,0.3,4.0,eligible
+21-1022,Healthcare Social Workers,21,187630,67880.0,0.421875,5.0,eligible
+21-1023,Mental Health and Substance Abuse Social Workers,21,132810,60280.0,0.3541666666666666,5.0,eligible
+21-1029,"Social Workers, All Other",21,62930,71900.0,,,no_exact_exposure
+21-1091,Health Education Specialists,21,65690,64070.0,0.5,4.0,eligible
+21-1092,Probation Officers and Correctional Treatment Specialists,21,89390,66270.0,0.4473684210526315,4.0,eligible
+21-1093,Social and Human Service Assistants,21,437860,45930.0,0.375,4.0,eligible
+21-1094,Community Health Workers,21,61660,51850.0,0.3472222222222222,4.0,eligible
+21-1099,"Community and Social Service Specialists, All Other",21,107730,56730.0,,,no_exact_exposure
+21-2011,Clergy,21,57200,60810.0,0.238095238095238,5.0,eligible
+21-2021,"Directors, Religious Activities and Education",21,22160,52100.0,0.4545454545454546,4.0,eligible
+21-2099,"Religious Workers, All Other",21,15760,45280.0,,,no_exact_exposure
+23-1011,Lawyers,23,754500,159670.0,0.475,5.0,eligible
+23-1012,Judicial Law Clerks,23,13290,64920.0,0.4482758620689655,5.0,eligible
+23-1021,"Administrative Law Judges, Adjudicators, and Hearing Officers",23,16370,117860.0,0.3461538461538461,5.0,eligible
+23-1022,"Arbitrators, Mediators, and Conciliators",23,9210,75530.0,0.3709677419354839,5.0,eligible
+23-1023,"Judges, Magistrate Judges, and Magistrates",23,24030,153990.0,0.25,5.0,eligible
+23-2011,Paralegals and Legal Assistants,23,392880,62890.0,0.45,3.0,eligible
+23-2093,"Title Examiners, Abstractors, and Searchers",23,48580,58650.0,0.5535714285714285,2.0,eligible
+23-2099,"Legal Support Workers, All Other",23,46760,72110.0,,,no_exact_exposure
+25-1011,"Business Teachers, Postsecondary",25,82150,99080.0,0.4204545454545454,5.0,eligible
+25-1021,"Computer Science Teachers, Postsecondary",25,35480,96980.0,0.369047619047619,5.0,eligible
+25-1022,"Mathematical Science Teachers, Postsecondary",25,47670,79940.0,0.4324324324324324,5.0,eligible
+25-1031,"Architecture Teachers, Postsecondary",25,7700,96870.0,0.426829268292683,5.0,eligible
+25-1032,"Engineering Teachers, Postsecondary",25,40270,109270.0,0.4166666666666666,5.0,eligible
+25-1041,"Agricultural Sciences Teachers, Postsecondary",25,8920,98700.0,0.5888888888888889,5.0,eligible
+25-1042,"Biological Science Teachers, Postsecondary",25,50190,84620.0,0.3979591836734693,5.0,eligible
+25-1043,"Forestry and Conservation Science Teachers, Postsecondary",25,1520,101420.0,0.4239130434782608,5.0,eligible
+25-1051,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",25,9900,103170.0,0.4,5.0,eligible
+25-1052,"Chemistry Teachers, Postsecondary",25,19980,93250.0,0.4019607843137255,5.0,eligible
+25-1053,"Environmental Science Teachers, Postsecondary",25,6690,94980.0,0.4239130434782608,5.0,eligible
+25-1054,"Physics Teachers, Postsecondary",25,13090,100310.0,0.3720930232558139,5.0,eligible
+25-1061,"Anthropology and Archeology Teachers, Postsecondary",25,5240,99650.0,0.4081632653061224,5.0,eligible
+25-1062,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",25,11300,85020.0,0.4444444444444445,5.0,eligible
+25-1063,"Economics Teachers, Postsecondary",25,11560,123920.0,0.4390243902439024,5.0,eligible
+25-1064,"Geography Teachers, Postsecondary",25,3330,97590.0,0.4659090909090909,5.0,eligible
+25-1065,"Political Science Teachers, Postsecondary",25,16970,98070.0,0.4146341463414634,5.0,eligible
+25-1066,"Psychology Teachers, Postsecondary",25,41530,80340.0,0.39,5.0,eligible
+25-1067,"Sociology Teachers, Postsecondary",25,11850,84290.0,0.3977272727272727,5.0,eligible
+25-1069,"Social Sciences Teachers, Postsecondary, All Other",25,16580,72990.0,,,no_exact_exposure
+25-1071,"Health Specialties Teachers, Postsecondary",25,221270,107310.0,0.3875,5.0,eligible
+25-1072,"Nursing Instructors and Teachers, Postsecondary",25,77960,80250.0,0.3725490196078431,5.0,eligible
+25-1081,"Education Teachers, Postsecondary",25,60830,75350.0,0.4404761904761904,5.0,eligible
+25-1082,"Library Science Teachers, Postsecondary",25,3630,80340.0,0.425531914893617,5.0,eligible
+25-1111,"Criminal Justice and Law Enforcement Teachers, Postsecondary",25,13150,76590.0,0.4375,5.0,eligible
+25-1112,"Law Teachers, Postsecondary",25,20060,128500.0,0.5875,5.0,eligible
+25-1113,"Social Work Teachers, Postsecondary",25,12610,77570.0,0.5113636363636364,5.0,eligible
+25-1121,"Art, Drama, and Music Teachers, Postsecondary",25,93560,78620.0,0.59375,5.0,eligible
+25-1122,"Communications Teachers, Postsecondary",25,29420,78580.0,0.5750000000000001,5.0,eligible
+25-1123,"English Language and Literature Teachers, Postsecondary",25,57720,78760.0,0.5714285714285714,5.0,eligible
+25-1124,"Foreign Language and Literature Teachers, Postsecondary",25,19830,79350.0,0.5666666666666667,5.0,eligible
+25-1125,"History Teachers, Postsecondary",25,18790,83820.0,0.5888888888888889,5.0,eligible
+25-1126,"Philosophy and Religion Teachers, Postsecondary",25,20460,80260.0,0.5909090909090909,5.0,eligible
+25-1192,"Family and Consumer Sciences Teachers, Postsecondary",25,2770,75870.0,0.65,5.0,eligible
+25-1193,"Recreation and Fitness Studies Teachers, Postsecondary",25,12630,77270.0,0.6162790697674418,5.0,eligible
+25-1194,"Career/Technical Education Teachers, Postsecondary",25,114110,63820.0,0.4487179487179487,3.0,eligible
+25-1199,"Postsecondary Teachers, All Other",25,149840,77640.0,,,no_exact_exposure
+25-2011,"Preschool Teachers, Except Special Education",25,478780,38140.0,0.3106060606060606,3.0,eligible
+25-2012,"Kindergarten Teachers, Except Special Education",25,108870,62680.0,0.2945205479452054,4.0,eligible
+25-2021,"Elementary School Teachers, Except Special Education",25,1388390,63970.0,0.3108108108108108,4.0,eligible
+25-2022,"Middle School Teachers, Except Special and Career/Technical Education",25,620090,64370.0,0.3405797101449275,4.0,eligible
+25-2023,"Career/Technical Education Teachers, Middle School",25,16870,65030.0,0.3387096774193548,4.0,eligible
+25-2031,"Secondary School Teachers, Except Special and Career/Technical Education",25,1065210,72040.0,0.3412698412698413,4.0,eligible
+25-2032,"Career/Technical Education Teachers, Secondary School",25,111420,66270.0,0.3333333333333333,4.0,eligible
+25-2051,"Special Education Teachers, Preschool",25,29510,64830.0,0.3071428571428571,5.0,eligible
+25-2052,"Special Education Teachers, Kindergarten and Elementary School",25,260870,65120.0,,,no_exact_exposure
+25-2057,"Special Education Teachers, Middle School",25,95200,66810.0,0.3051948051948052,4.0,eligible
+25-2058,"Special Education Teachers, Secondary School",25,163930,74260.0,0.2948717948717949,4.0,eligible
+25-2059,"Special Education Teachers, All Other",25,33930,76580.0,,,no_exact_exposure
+25-3011,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",25,37310,61540.0,0.4264705882352941,4.0,eligible
+25-3021,Self-Enrichment Teachers,25,332110,46800.0,0.38,3.0,eligible
+25-3031,"Substitute Teachers, Short-Term",25,524770,41670.0,0.0833333333333333,4.0,eligible
+25-3041,Tutors,25,175070,43350.0,0.3714285714285714,3.0,eligible
+25-3099,"Teachers and Instructors, All Other",25,113790,66140.0,,,no_exact_exposure
+25-4011,Archivists,25,7970,64550.0,0.5,5.0,eligible
+25-4012,Curators,25,12150,63420.0,0.5185185185185185,5.0,eligible
+25-4013,Museum Technicians and Conservators,25,12310,51440.0,0.2368421052631578,4.0,eligible
+25-4022,Librarians and Media Collections Specialists,25,133790,68270.0,0.5,5.0,eligible
+25-4031,Library Technicians,25,68690,44580.0,0.5288461538461539,3.0,eligible
+25-9021,Farm and Home Management Educators,25,8220,60220.0,0.537037037037037,5.0,eligible
+25-9031,Instructional Coordinators,25,227760,77440.0,0.525,5.0,eligible
+25-9044,"Teaching Assistants, Postsecondary",25,164090,42910.0,0.3636363636363636,5.0,eligible
+25-9045,"Teaching Assistants, Except Postsecondary",25,1420350,36780.0,,,no_exact_exposure
+25-9099,"Educational Instruction and Library Workers, All Other",25,118590,50890.0,,,no_exact_exposure
+27-1011,Art Directors,27,53070,114850.0,0.4310344827586206,4.0,eligible
+27-1012,Craft Artists,27,4580,46080.0,0.2241379310344827,3.0,eligible
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators",27,11220,55490.0,0.3125,3.0,eligible
+27-1014,Special Effects Artists and Animators,27,19970,102030.0,0.475,4.0,eligible
+27-1019,"Artists and Related Workers, All Other",27,6930,71240.0,,,no_exact_exposure
+27-1021,Commercial and Industrial Designers,27,33490,83910.0,0.4137931034482758,4.0,eligible
+27-1022,Fashion Designers,27,21450,80960.0,0.375,3.0,eligible
+27-1023,Floral Designers,27,40590,37360.0,0.2666666666666666,2.0,eligible
+27-1024,Graphic Designers,27,197830,62960.0,0.4107142857142857,4.0,eligible
+27-1025,Interior Designers,27,71500,67190.0,0.3620689655172414,4.0,eligible
+27-1026,Merchandise Displayers and Window Trimmers,27,165220,39390.0,0.2682926829268293,3.0,eligible
+27-1027,Set and Exhibit Designers,27,10630,75240.0,0.358695652173913,5.0,eligible
+27-1029,"Designers, All Other",27,9480,64950.0,,,no_exact_exposure
+27-2011,Actors,27,55000,,0.15625,2.0,no_numeric_annual_median
+27-2012,Producers and Directors,27,143120,90360.0,0.4787234042553191,4.0,eligible
+27-2021,Athletes and Sports Competitors,27,15070,66710.0,0.0,2.0,eligible
+27-2022,Coaches and Scouts,27,248950,47320.0,0.1444444444444444,4.0,eligible
+27-2023,"Umpires, Referees, and Other Sports Officials",27,15780,40710.0,0.1666666666666666,2.0,eligible
+27-2031,Dancers,27,8130,,0.0416666666666666,3.0,no_numeric_annual_median
+27-2032,Choreographers,27,2860,55310.0,0.1714285714285714,3.0,eligible
+27-2041,Music Directors and Composers,27,12540,73710.0,0.2807017543859649,4.0,eligible
+27-2042,Musicians and Singers,27,36180,,0.1326530612244897,4.0,no_numeric_annual_median
+27-2091,"Disc Jockeys, Except Radio",27,7920,,0.3684210526315789,2.0,no_numeric_annual_median
+27-2099,"Entertainers and Performers, Sports and Related Workers, All Other",27,16550,,,,no_numeric_annual_median
+27-3011,Broadcast Announcers and Radio Disc Jockeys,27,21240,47340.0,0.5375,4.0,eligible
+27-3023,"News Analysts, Reporters, and Journalists",27,39250,62200.0,0.6333333333333333,4.0,eligible
+27-3031,Public Relations Specialists,27,283380,74750.0,0.7878787878787878,4.0,eligible
+27-3041,Editors,27,91690,77920.0,0.6470588235294118,4.0,eligible
+27-3042,Technical Writers,27,45500,90390.0,0.6333333333333333,4.0,eligible
+27-3043,Writers and Authors,27,47940,76910.0,0.8076923076923077,4.0,eligible
+27-3091,Interpreters and Translators,27,52060,60170.0,0.84,4.0,eligible
+27-3092,Court Reporters and Simultaneous Captioners,27,12870,72420.0,0.5208333333333333,3.0,eligible
+27-3099,"Media and Communication Workers, All Other",27,19590,73620.0,,,no_exact_exposure
+27-4011,Audio and Video Technicians,27,70230,58100.0,0.3,3.0,eligible
+27-4012,Broadcast Technicians,27,21110,59570.0,0.2142857142857142,3.0,eligible
+27-4014,Sound Engineering Technicians,27,13080,73130.0,0.2777777777777778,3.0,eligible
+27-4015,Lighting Technicians,27,8900,68060.0,0.09375,3.0,eligible
+27-4021,Photographers,27,51760,44660.0,0.21875,3.0,eligible
+27-4031,"Camera Operators, Television, Video, and Film",27,21550,74990.0,0.1818181818181818,3.0,eligible
+27-4032,Film and Video Editors,27,25610,75420.0,0.4722222222222222,4.0,eligible
+27-4099,"Media and Communication Equipment Workers, All Other",27,12450,70720.0,,,no_exact_exposure
+29-1011,Chiropractors,29,39630,79200.0,0.3181818181818182,5.0,eligible
+29-1021,"Dentists, General",29,124390,170950.0,0.225,5.0,eligible
+29-1022,Oral and Maxillofacial Surgeons,29,4910,352220.0,0.08,5.0,eligible
+29-1023,Orthodontists,29,6210,289140.0,0.2,5.0,eligible
+29-1024,Prosthodontists,29,870,311180.0,0.0909090909090909,5.0,eligible
+29-1029,"Dentists, All Other Specialists",29,5230,224990.0,,,no_exact_exposure
+29-1031,Dietitians and Nutritionists,29,77570,76400.0,0.4634146341463415,5.0,eligible
+29-1041,Optometrists,29,42790,136570.0,0.05,5.0,eligible
+29-1051,Pharmacists,29,321970,140910.0,0.3999999999999999,5.0,eligible
+29-1071,Physician Assistants,29,162150,135880.0,0.125,5.0,eligible
+29-1081,Podiatrists,29,9680,160300.0,0.2857142857142857,5.0,eligible
+29-1122,Occupational Therapists,29,162450,100330.0,0.3939393939393939,5.0,eligible
+29-1123,Physical Therapists,29,267330,102760.0,0.3404255319148936,5.0,eligible
+29-1124,Radiation Therapists,29,17070,105310.0,0.1707317073170731,3.0,eligible
+29-1125,Recreational Therapists,29,14930,61960.0,0.3636363636363636,4.0,eligible
+29-1126,Respiratory Therapists,29,139790,82280.0,0.1904761904761904,3.0,eligible
+29-1127,Speech-Language Pathologists,29,183390,97870.0,0.3902439024390244,5.0,eligible
+29-1128,Exercise Physiologists,29,8560,59460.0,0.34,4.0,eligible
+29-1129,"Therapists, All Other",29,22640,77930.0,,,no_exact_exposure
+29-1131,Veterinarians,29,83900,130100.0,0.2297297297297297,5.0,eligible
+29-1141,Registered Nurses,29,3379720,97550.0,0.3809523809523809,4.0,eligible
+29-1151,Nurse Anesthetists,29,51840,236590.0,0.125,5.0,eligible
+29-1161,Nurse Midwives,29,7920,134040.0,0.2926829268292683,5.0,eligible
+29-1171,Nurse Practitioners,29,323040,132300.0,0.3148148148148147,5.0,eligible
+29-1181,Audiologists,29,13660,95780.0,0.4545454545454546,5.0,eligible
+29-1211,Anesthesiologists,29,38760,391490.0,0.2941176470588235,5.0,eligible
+29-1212,Cardiologists,29,17290,496010.0,0.2307692307692307,5.0,eligible
+29-1213,Dermatologists,29,11370,328730.0,0.3235294117647059,5.0,eligible
+29-1214,Emergency Medicine Physicians,29,32880,335550.0,0.3529411764705882,5.0,eligible
+29-1215,Family Medicine Physicians,29,107510,244180.0,0.375,5.0,eligible
+29-1216,General Internal Medicine Physicians,29,67150,256560.0,0.3714285714285714,5.0,eligible
+29-1217,Neurologists,29,10590,248560.0,0.3695652173913043,5.0,eligible
+29-1218,Obstetricians and Gynecologists,29,21260,292910.0,0.3035714285714285,5.0,eligible
+29-1221,"Pediatricians, General",29,39390,210040.0,0.3666666666666667,5.0,eligible
+29-1222,"Physicians, Pathologists",29,11110,312400.0,0.3181818181818182,5.0,eligible
+29-1223,Psychiatrists,29,27980,281870.0,0.5217391304347826,5.0,eligible
+29-1224,Radiologists,29,26770,420860.0,0.5111111111111112,5.0,eligible
+29-1229,"Physicians, All Other",29,342720,265930.0,,,no_exact_exposure
+29-1241,"Ophthalmologists, Except Pediatric",29,8950,300080.0,0.3382352941176471,5.0,eligible
+29-1242,"Orthopedic Surgeons, Except Pediatric",29,14100,358550.0,0.2333333333333333,5.0,eligible
+29-1243,Pediatric Surgeons,29,1190,559030.0,0.2222222222222222,5.0,eligible
+29-1249,"Surgeons, All Other",29,25140,414010.0,,,no_exact_exposure
+29-1291,Acupuncturists,29,7830,76040.0,0.3055555555555555,5.0,eligible
+29-1292,Dental Hygienists,29,222740,98100.0,0.09375,3.0,eligible
+29-1299,"Healthcare Diagnosing or Treating Practitioners, All Other",29,28630,115210.0,,,no_exact_exposure
+29-2010,Clinical Laboratory Technologists and Technicians,29,332940,62930.0,,,no_exact_exposure
+29-2031,Cardiovascular Technologists and Technicians,29,62960,74310.0,0.1714285714285714,3.0,eligible
+29-2032,Diagnostic Medical Sonographers,29,90160,96590.0,0.2894736842105263,3.0,eligible
+29-2033,Nuclear Medicine Technologists,29,17080,101370.0,0.2580645161290322,3.0,eligible
+29-2034,Radiologic Technologists and Technicians,29,230490,80110.0,0.2807017543859649,3.0,eligible
+29-2035,Magnetic Resonance Imaging Technologists,29,43390,95480.0,0.2222222222222222,3.0,eligible
+29-2036,Medical Dosimetrists,29,3410,147470.0,0.3,4.0,eligible
+29-2042,Emergency Medical Technicians,29,180510,44470.0,0.2083333333333333,3.0,eligible
+29-2043,Paramedics,29,100610,60600.0,0.1923076923076923,3.0,eligible
+29-2051,Dietetic Technicians,29,31560,37640.0,0.4130434782608695,3.0,eligible
+29-2052,Pharmacy Technicians,29,471680,45750.0,0.4264705882352941,3.0,eligible
+29-2053,Psychiatric Technicians,29,156960,45130.0,0.34,3.0,eligible
+29-2055,Surgical Technologists,29,117460,64650.0,0.0166666666666666,3.0,eligible
+29-2056,Veterinary Technologists and Technicians,29,129140,47380.0,0.1475409836065573,3.0,eligible
+29-2057,Ophthalmic Medical Technicians,29,71010,45570.0,0.1052631578947368,3.0,eligible
+29-2061,Licensed Practical and Licensed Vocational Nurses,29,648410,64400.0,0.25,3.0,eligible
+29-2072,Medical Records Specialists,29,194720,51140.0,0.5588235294117647,3.0,eligible
+29-2081,"Opticians, Dispensing",29,73530,47260.0,0.238095238095238,3.0,eligible
+29-2091,Orthotists and Prosthetists,29,9390,81110.0,0.1896551724137931,5.0,eligible
+29-2092,Hearing Aid Specialists,29,11270,65160.0,0.05,3.0,eligible
+29-2099,"Health Technologists and Technicians, All Other",29,182610,50290.0,,,no_exact_exposure
+29-9021,Health Information Technologists and Medical Registrars,29,38100,68020.0,0.53125,3.0,eligible
+29-9091,Athletic Trainers,29,30500,62520.0,0.4069767441860465,5.0,eligible
+29-9092,Genetic Counselors,29,3740,100040.0,0.631578947368421,5.0,eligible
+29-9093,Surgical Assistants,29,22270,66800.0,0.0392156862745098,3.0,eligible
+29-9099,"Healthcare Practitioners and Technical Workers, All Other",29,35010,65790.0,,,no_exact_exposure
+31-1120,Home Health and Personal Care Aides,31,4305810,35800.0,,,no_exact_exposure
+31-1131,Nursing Assistants,31,1448910,42260.0,0.135593220338983,3.0,eligible
+31-1132,Orderlies,31,52440,38290.0,0.046875,2.0,eligible
+31-1133,Psychiatric Aides,31,35520,44910.0,0.125,2.0,eligible
+31-2011,Occupational Therapy Assistants,31,51290,72300.0,0.2325581395348837,3.0,eligible
+31-2012,Occupational Therapy Aides,31,4310,39160.0,0.074074074074074,3.0,eligible
+31-2021,Physical Therapist Assistants,31,112430,68380.0,0.1025641025641025,3.0,eligible
+31-2022,Physical Therapist Aides,31,48150,35240.0,0.1515151515151515,2.0,eligible
+31-9011,Massage Therapists,31,98790,58450.0,0.1851851851851851,3.0,eligible
+31-9091,Dental Assistants,31,387790,48070.0,0.1,3.0,eligible
+31-9092,Medical Assistants,31,817870,45690.0,0.141025641025641,3.0,eligible
+31-9093,Medical Equipment Preparers,31,77420,47700.0,0.037037037037037,2.0,eligible
+31-9094,Medical Transcriptionists,31,41550,40410.0,0.2321428571428571,3.0,eligible
+31-9095,Pharmacy Aides,31,39530,37680.0,0.14,2.0,eligible
+31-9096,Veterinary Assistants and Laboratory Animal Caretakers,31,126580,38150.0,0.1481481481481481,2.0,eligible
+31-9097,Phlebotomists,31,143540,45230.0,0.1097560975609756,3.0,eligible
+31-9099,"Healthcare Support Workers, All Other",31,109740,48430.0,,,no_exact_exposure
+33-1011,First-Line Supervisors of Correctional Officers,33,53380,77970.0,0.2826086956521739,3.0,eligible
+33-1012,First-Line Supervisors of Police and Detectives,33,154610,106040.0,0.3552631578947368,2.0,eligible
+33-1021,First-Line Supervisors of Firefighting and Prevention Workers,33,99140,93530.0,0.4056603773584905,3.0,eligible
+33-1091,First-Line Supervisors of Security Workers,33,81480,55940.0,0.2619047619047618,2.0,eligible
+33-1099,"First-Line Supervisors of Protective Service Workers, All Other",33,20690,76400.0,,,no_exact_exposure
+33-2011,Firefighters,33,345990,59280.0,0.087719298245614,3.0,eligible
+33-2021,Fire Inspectors and Investigators,33,13800,75920.0,0.3846153846153846,3.0,eligible
+33-2022,Forest Fire Inspectors and Prevention Specialists,33,2780,56870.0,0.375,3.0,eligible
+33-3011,Bailiffs,33,17310,56600.0,0.1607142857142857,3.0,eligible
+33-3012,Correctional Officers and Jailers,33,380500,58940.0,0.2386363636363636,2.0,eligible
+33-3021,Detectives and Criminal Investigators,33,114430,93790.0,0.3,3.0,eligible
+33-3031,Fish and Game Wardens,33,5770,74060.0,0.1590909090909091,4.0,eligible
+33-3041,Parking Enforcement Workers,33,9050,46730.0,0.3205128205128205,2.0,eligible
+33-3051,Police and Sheriff's Patrol Officers,33,670520,76210.0,0.2327586206896551,3.0,eligible
+33-3052,Transit and Railroad Police,33,4390,90230.0,0.4375,3.0,eligible
+33-9011,Animal Control Workers,33,12070,45660.0,0.1333333333333333,2.0,eligible
+33-9021,Private Detectives and Investigators,33,35580,51220.0,0.3888888888888888,3.0,eligible
+33-9031,Gambling Surveillance Officers and Gambling Investigators,33,9520,43370.0,0.3125,2.0,eligible
+33-9032,Security Guards,33,1283470,38020.0,0.2499999999999999,2.0,eligible
+33-9091,Crossing Guards and Flaggers,33,94360,38100.0,0.2631578947368421,2.0,eligible
+33-9092,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",33,157550,33580.0,0.16,2.0,eligible
+33-9093,Transportation Security Screeners,33,50290,66770.0,0.23,2.0,eligible
+33-9094,School Bus Monitors,33,78420,35100.0,0.1944444444444444,2.0,eligible
+33-9099,"Protective Service Workers, All Other",33,81500,42540.0,,,no_exact_exposure
+35-1011,Chefs and Head Cooks,35,200040,62470.0,0.2619047619047618,3.0,eligible
+35-1012,First-Line Supervisors of Food Preparation and Serving Workers,35,1223240,44080.0,0.2555555555555555,2.0,eligible
+35-2011,"Cooks, Fast Food",35,641070,30890.0,0.0263157894736842,1.0,eligible
+35-2012,"Cooks, Institution and Cafeteria",35,441050,37450.0,0.0862068965517241,2.0,eligible
+35-2013,"Cooks, Private Household",35,1100,47940.0,0.28,3.0,eligible
+35-2014,"Cooks, Restaurant",35,1409890,37390.0,0.1216216216216216,2.0,eligible
+35-2015,"Cooks, Short Order",35,138650,35880.0,0.0,2.0,eligible
+35-2019,"Cooks, All Other",35,19350,37690.0,,,no_exact_exposure
+35-2021,Food Preparation Workers,35,893600,35320.0,0.0462962962962962,2.0,eligible
+35-3011,Bartenders,35,756390,34340.0,0.1388888888888889,2.0,eligible
+35-3023,Fast Food and Counter Workers,35,3854050,31200.0,0.0729166666666666,1.0,eligible
+35-3031,Waiters and Waitresses,35,2270910,35230.0,0.2244897959183673,2.0,eligible
+35-3041,"Food Servers, Nonrestaurant",35,293900,35360.0,0.1111111111111111,2.0,eligible
+35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,35,542750,33980.0,0.0,1.0,eligible
+35-9021,Dishwashers,35,477450,34810.0,0.0,1.0,eligible
+35-9031,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",35,432690,31200.0,0.3285714285714285,1.0,eligible
+35-9099,"Food Preparation and Serving Related Workers, All Other",35,84630,35840.0,,,no_exact_exposure
+37-1011,First-Line Supervisors of Housekeeping and Janitorial Workers,37,178760,49100.0,0.2551020408163265,2.0,eligible
+37-1012,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",37,130760,58430.0,0.2454545454545454,3.0,eligible
+37-2011,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",37,2209760,36840.0,0.0277777777777777,3.0,eligible
+37-2012,Maids and Housekeeping Cleaners,37,860670,35510.0,0.0588235294117647,1.0,eligible
+37-2019,"Building Cleaning Workers, All Other",37,17210,44040.0,,,no_exact_exposure
+37-2021,Pest Control Workers,37,102620,45250.0,0.2291666666666666,2.0,eligible
+37-3011,Landscaping and Groundskeeping Workers,37,952640,39150.0,0.024390243902439,1.0,eligible
+37-3012,"Pesticide Handlers, Sprayers, and Applicators, Vegetation",37,27050,46340.0,0.0555555555555555,2.0,eligible
+37-3013,Tree Trimmers and Pruners,37,55160,50960.0,0.0609756097560975,2.0,eligible
+37-3019,"Grounds Maintenance Workers, All Other",37,13630,46860.0,,,no_exact_exposure
+39-1013,First-Line Supervisors of Gambling Services Workers,39,26010,63820.0,0.3365384615384615,2.0,eligible
+39-1014,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",39,103190,48560.0,0.3421052631578947,2.0,eligible
+39-1022,First-Line Supervisors of Personal Service Workers,39,114110,48590.0,0.3620689655172414,3.0,eligible
+39-2011,Animal Trainers,39,18770,39990.0,0.1379310344827586,2.0,eligible
+39-2021,Animal Caretakers,39,266910,35360.0,0.1818181818181818,2.0,eligible
+39-3011,Gambling Dealers,39,83910,34320.0,0.1486486486486486,2.0,eligible
+39-3012,Gambling and Sports Book Writers and Runners,39,8950,34980.0,0.2307692307692307,2.0,eligible
+39-3019,"Gambling Service Workers, All Other",39,14140,36310.0,,,no_exact_exposure
+39-3021,Motion Picture Projectionists,39,1480,38270.0,0.0757575757575757,2.0,eligible
+39-3031,"Ushers, Lobby Attendants, and Ticket Takers",39,121770,32910.0,0.1999999999999999,2.0,eligible
+39-3091,Amusement and Recreation Attendants,39,397830,32150.0,0.3653846153846154,1.0,eligible
+39-3092,Costume Attendants,39,6510,50400.0,0.2361111111111111,2.0,eligible
+39-3093,"Locker Room, Coatroom, and Dressing Room Attendants",39,15560,36300.0,0.1451612903225806,2.0,eligible
+39-3099,"Entertainment Attendants and Related Workers, All Other",39,7060,32640.0,,,no_exact_exposure
+39-4011,Embalmers,39,3890,58780.0,0.04,3.0,eligible
+39-4012,Crematory Operators,39,2970,43650.0,0.125,2.0,eligible
+39-4021,Funeral Attendants,39,31090,35680.0,0.2333333333333333,2.0,eligible
+39-4031,"Morticians, Undertakers, and Funeral Arrangers",39,25100,55010.0,0.0930232558139534,3.0,eligible
+39-5011,Barbers,39,15000,38210.0,0.0735294117647058,3.0,eligible
+39-5012,"Hairdressers, Hairstylists, and Cosmetologists",39,305710,35790.0,0.0526315789473684,3.0,eligible
+39-5091,"Makeup Artists, Theatrical and Performance",39,2340,97150.0,0.2439024390243902,3.0,eligible
+39-5092,Manicurists and Pedicurists,39,152770,35760.0,0.0555555555555555,2.0,eligible
+39-5093,Shampooers,39,8070,32600.0,0.0714285714285714,2.0,eligible
+39-5094,Skincare Specialists,39,72890,45330.0,0.106060606060606,3.0,eligible
+39-6011,Baggage Porters and Bellhops,39,28510,37080.0,0.2777777777777778,2.0,eligible
+39-6012,Concierges,39,49240,38950.0,0.7,2.0,eligible
+39-7010,Tour and Travel Guides,39,53500,38120.0,,,no_exact_exposure
+39-9011,Childcare Workers,39,518910,34980.0,0.3295454545454545,2.0,eligible
+39-9031,Exercise Trainers and Group Fitness Instructors,39,322930,47160.0,0.2352941176470588,3.0,eligible
+39-9032,Recreation Workers,39,331490,36560.0,0.25,4.0,eligible
+39-9041,Residential Advisors,39,84760,42240.0,0.28,3.0,eligible
+39-9099,"Personal Care and Service Workers, All Other",39,60420,41600.0,,,no_exact_exposure
+41-1011,First-Line Supervisors of Retail Sales Workers,41,1121800,48520.0,0.4054054054054054,2.0,eligible
+41-1012,First-Line Supervisors of Non-Retail Sales Workers,41,214390,87520.0,0.4444444444444444,4.0,eligible
+41-2011,Cashiers,41,3089410,32880.0,0.3604651162790697,2.0,eligible
+41-2012,Gambling Change Persons and Booth Cashiers,41,21530,36220.0,0.3095238095238095,2.0,eligible
+41-2021,Counter and Rental Clerks,41,400810,41300.0,0.6774193548387096,2.0,eligible
+41-2022,Parts Salespersons,41,270070,38630.0,0.3428571428571428,2.0,eligible
+41-2031,Retail Salespersons,41,3897860,35410.0,0.3552631578947368,2.0,eligible
+41-3011,Advertising Sales Agents,41,91700,64820.0,0.6923076923076923,4.0,eligible
+41-3021,Insurance Sales Agents,41,479100,62280.0,0.5303030303030303,4.0,eligible
+41-3031,"Securities, Commodities, and Financial Services Sales Agents",41,489570,78660.0,0.5192307692307693,4.0,eligible
+41-3041,Travel Agents,41,55110,50160.0,0.5625,3.0,eligible
+41-3091,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",41,1256010,69990.0,0.5666666666666667,2.0,eligible
+41-4011,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",41,284800,104920.0,0.5701754385964912,4.0,eligible
+41-4012,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",41,1238190,72080.0,0.7068965517241379,4.0,eligible
+41-9011,Demonstrators and Product Promoters,41,64520,39320.0,0.3974358974358974,2.0,eligible
+41-9012,Models,41,3780,48470.0,0.4,2.0,eligible
+41-9021,Real Estate Brokers,41,46100,73220.0,0.421875,4.0,eligible
+41-9022,Real Estate Sales Agents,41,193370,52830.0,0.4107142857142857,3.0,eligible
+41-9031,Sales Engineers,41,51790,124900.0,0.5340909090909091,4.0,eligible
+41-9041,Telemarketers,41,58430,35450.0,0.5277777777777778,2.0,eligible
+41-9091,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",41,2760,41380.0,0.5217391304347826,1.0,eligible
+41-9099,"Sales and Related Workers, All Other",41,93180,48280.0,,,no_exact_exposure
+43-1011,First-Line Supervisors of Office and Administrative Support Workers,43,1436680,69500.0,0.53125,3.0,eligible
+43-2011,"Switchboard Operators, Including Answering Service",43,34280,38630.0,0.4838709677419355,2.0,eligible
+43-2021,Telephone Operators,43,3430,41740.0,0.5526315789473684,2.0,eligible
+43-2099,"Communications Equipment Operators, All Other",43,1200,54680.0,,,no_exact_exposure
+43-3011,Bill and Account Collectors,43,158830,47030.0,0.4285714285714285,2.0,eligible
+43-3021,Billing and Posting Clerks,43,404060,48500.0,0.4166666666666666,3.0,eligible
+43-3031,"Bookkeeping, Accounting, and Auditing Clerks",43,1373680,50670.0,0.313953488372093,3.0,eligible
+43-3041,Gambling Cage Workers,43,14430,37580.0,0.4193548387096774,2.0,eligible
+43-3051,Payroll and Timekeeping Clerks,43,153140,58260.0,0.4864864864864865,3.0,eligible
+43-3061,Procurement Clerks,43,55810,50580.0,0.4571428571428571,2.0,eligible
+43-3071,Tellers,43,329480,43030.0,0.3333333333333333,2.0,eligible
+43-3099,"Financial Clerks, All Other",43,36260,53830.0,,,no_exact_exposure
+43-4011,Brokerage Clerks,43,35940,65750.0,0.8,3.0,eligible
+43-4021,Correspondence Clerks,43,4290,46800.0,0.7321428571428571,2.0,eligible
+43-4031,"Court, Municipal, and License Clerks",43,179750,48700.0,0.5909090909090908,2.0,eligible
+43-4041,"Credit Authorizers, Checkers, and Clerks",43,12030,50080.0,0.5750000000000001,2.0,eligible
+43-4051,Customer Service Representatives,43,2595750,44770.0,0.7045454545454546,2.0,eligible
+43-4061,"Eligibility Interviewers, Government Programs",43,154800,54210.0,0.62,3.0,eligible
+43-4071,File Clerks,43,73440,43600.0,0.4705882352941176,2.0,eligible
+43-4081,"Hotel, Motel, and Resort Desk Clerks",43,261420,35070.0,0.3974358974358974,2.0,eligible
+43-4111,"Interviewers, Except Eligibility and Loan",43,148060,45920.0,0.4310344827586206,3.0,eligible
+43-4121,"Library Assistants, Clerical",43,85520,36910.0,0.4396551724137931,2.0,eligible
+43-4131,Loan Interviewers and Clerks,43,164790,50020.0,0.5,3.0,eligible
+43-4141,New Accounts Clerks,43,36860,47670.0,0.6,3.0,eligible
+43-4151,Order Clerks,43,75200,46170.0,0.6,2.0,eligible
+43-4161,"Human Resources Assistants, Except Payroll and Timekeeping",43,90220,50610.0,0.4655172413793103,3.0,eligible
+43-4171,Receptionists and Information Clerks,43,910180,38010.0,0.5833333333333334,2.0,eligible
+43-4181,Reservation and Transportation Ticket Agents and Travel Clerks,43,118710,44390.0,0.5285714285714286,2.0,eligible
+43-4199,"Information and Record Clerks, All Other",43,134920,49500.0,,,no_exact_exposure
+43-5011,Cargo and Freight Agents,43,97670,52260.0,0.2727272727272727,2.0,eligible
+43-5021,Couriers and Messengers,43,68640,39200.0,0.1551724137931034,2.0,eligible
+43-5031,Public Safety Telecommunicators,43,102500,53040.0,0.59375,2.0,eligible
+43-5032,"Dispatchers, Except Police, Fire, and Ambulance",43,202810,50340.0,0.6521739130434783,2.0,eligible
+43-5041,"Meter Readers, Utilities",43,19430,48150.0,0.3541666666666666,2.0,eligible
+43-5051,Postal Service Clerks,43,73720,62130.0,0.2777777777777778,2.0,eligible
+43-5052,Postal Service Mail Carriers,43,328820,60550.0,0.3461538461538461,2.0,eligible
+43-5053,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",43,105200,58470.0,0.125,2.0,eligible
+43-5061,"Production, Planning, and Expediting Clerks",43,390160,59650.0,0.5192307692307693,2.0,eligible
+43-5071,"Shipping, Receiving, and Inventory Clerks",43,816870,45260.0,0.3571428571428571,2.0,eligible
+43-5111,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",43,53300,46380.0,0.2758620689655172,2.0,eligible
+43-6011,Executive Secretaries and Executive Administrative Assistants,43,459910,76590.0,0.7432432432432433,3.0,eligible
+43-6012,Legal Secretaries and Administrative Assistants,43,156280,55570.0,0.7608695652173912,3.0,eligible
+43-6013,Medical Secretaries and Administrative Assistants,43,961610,45930.0,0.611111111111111,2.0,eligible
+43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",43,1706790,47540.0,0.5673076923076923,2.0,eligible
+43-9021,Data Entry Keyers,43,127080,41340.0,0.4999999999999999,2.0,eligible
+43-9022,Word Processors and Typists,43,35010,49280.0,0.4864864864864865,2.0,eligible
+43-9031,Desktop Publishers,43,3350,55290.0,0.4838709677419355,3.0,eligible
+43-9041,Insurance Claims and Policy Processing Clerks,43,214260,49230.0,0.5119047619047619,2.0,eligible
+43-9051,"Mail Clerks and Mail Machine Operators, Except Postal Service",43,55230,39280.0,0.1216216216216216,2.0,eligible
+43-9061,"Office Clerks, General",43,2464940,45010.0,0.5,2.0,eligible
+43-9071,"Office Machine Operators, Except Computer",43,25130,40960.0,0.1764705882352941,2.0,eligible
+43-9081,Proofreaders and Copy Markers,43,4580,51120.0,0.6000000000000001,4.0,eligible
+43-9111,Statistical Assistants,43,4710,50330.0,0.6739130434782609,4.0,eligible
+43-9199,"Office and Administrative Support Workers, All Other",43,192260,45670.0,,,no_exact_exposure
+45-1011,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",45,27960,59320.0,0.1578947368421052,3.0,eligible
+45-2011,Agricultural Inspectors,45,14410,49940.0,0.2916666666666666,2.0,eligible
+45-2021,Animal Breeders,45,1330,51130.0,0.0757575757575757,2.0,eligible
+45-2041,"Graders and Sorters, Agricultural Products",45,25180,35730.0,0.05,1.0,eligible
+45-2091,Agricultural Equipment Operators,45,28500,41730.0,0.0,1.0,eligible
+45-2092,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",45,265500,35660.0,0.0714285714285714,1.0,eligible
+45-2093,"Farmworkers, Farm, Ranch, and Aquacultural Animals",45,32810,36670.0,0.078125,2.0,eligible
+45-2099,"Agricultural Workers, All Other",45,3620,39850.0,,,no_exact_exposure
+45-4011,Forest and Conservation Workers,45,6050,43680.0,0.0652173913043478,2.0,eligible
+45-4021,Fallers,45,3130,52100.0,0.125,1.0,eligible
+45-4022,Logging Equipment Operators,45,21060,49740.0,0.0625,1.0,eligible
+45-4023,Log Graders and Scalers,45,3070,46330.0,0.1578947368421052,2.0,eligible
+45-4029,"Logging Workers, All Other",45,1700,50840.0,,,no_exact_exposure
+47-1011,First-Line Supervisors of Construction Trades and Extraction Workers,47,812210,79920.0,0.2,3.0,eligible
+47-2011,Boilermakers,47,10190,76410.0,0.0,2.0,eligible
+47-2021,Brickmasons and Blockmasons,47,52550,62120.0,0.0,2.0,eligible
+47-2022,Stonemasons,47,7820,57390.0,0.0,2.0,eligible
+47-2031,Carpenters,47,670090,60580.0,0.0888888888888888,2.0,eligible
+47-2041,Carpet Installers,47,13780,50340.0,0.03125,2.0,eligible
+47-2042,"Floor Layers, Except Carpet, Wood, and Hard Tiles",47,23640,56460.0,0.0,2.0,eligible
+47-2043,Floor Sanders and Finishers,47,3720,50440.0,0.0,1.0,eligible
+47-2044,Tile and Stone Setters,47,35850,55690.0,0.0375,2.0,eligible
+47-2051,Cement Masons and Concrete Finishers,47,206170,57020.0,0.0,1.0,eligible
+47-2053,Terrazzo Workers and Finishers,47,1180,76170.0,0.0227272727272727,2.0,eligible
+47-2061,Construction Laborers,47,1096780,47120.0,0.025,2.0,eligible
+47-2071,"Paving, Surfacing, and Tamping Equipment Operators",47,41820,53340.0,0.0,2.0,eligible
+47-2072,Pile Driver Operators,47,2310,73300.0,0.0,2.0,eligible
+47-2073,Operating Engineers and Other Construction Equipment Operators,47,478090,59850.0,0.0869565217391304,2.0,eligible
+47-2081,Drywall and Ceiling Tile Installers,47,83080,58930.0,0.0208333333333333,2.0,eligible
+47-2082,Tapers,47,12840,68270.0,0.0,2.0,eligible
+47-2111,Electricians,47,757220,63190.0,0.1463414634146341,3.0,eligible
+47-2121,Glaziers,47,58480,57080.0,0.03125,2.0,eligible
+47-2131,"Insulation Workers, Floor, Ceiling, and Wall",47,44440,49120.0,0.1,2.0,eligible
+47-2132,"Insulation Workers, Mechanical",47,25660,58340.0,0.0454545454545454,2.0,eligible
+47-2141,"Painters, Construction and Maintenance",47,225190,49400.0,0.0285714285714285,2.0,eligible
+47-2142,Paperhangers,47,1570,52140.0,0.0,2.0,eligible
+47-2151,Pipelayers,47,33050,49000.0,0.0,1.0,eligible
+47-2152,"Plumbers, Pipefitters, and Steamfitters",47,465840,63800.0,0.0555555555555555,3.0,eligible
+47-2161,Plasterers and Stucco Masons,47,19310,57660.0,0.0384615384615384,1.0,eligible
+47-2171,Reinforcing Iron and Rebar Workers,47,13800,58970.0,0.0,2.0,eligible
+47-2181,Roofers,47,135490,55440.0,0.0,2.0,eligible
+47-2211,Sheet Metal Workers,47,119770,61800.0,0.0394736842105263,2.0,eligible
+47-2221,Structural Iron and Steel Workers,47,68380,62780.0,0.0,2.0,eligible
+47-2231,Solar Photovoltaic Installers,47,31350,53140.0,0.11,2.0,eligible
+47-3011,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",47,14170,47550.0,0.0,2.0,eligible
+47-3012,Helpers--Carpenters,47,21680,43780.0,0.0,2.0,eligible
+47-3013,Helpers--Electricians,47,63630,42670.0,0.0,2.0,eligible
+47-3014,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",47,7490,40470.0,0.0,1.0,eligible
+47-3015,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",47,44330,42360.0,0.0,2.0,eligible
+47-3016,Helpers--Roofers,47,6030,44160.0,0.0,2.0,eligible
+47-3019,"Helpers, Construction Trades, All Other",47,24770,42670.0,,,no_exact_exposure
+47-4011,Construction and Building Inspectors,47,146720,74690.0,0.1379310344827586,3.0,eligible
+47-4021,Elevator and Escalator Installers and Repairers,47,23790,109910.0,0.0789473684210526,3.0,eligible
+47-4031,Fence Erectors,47,24480,47980.0,0.0256410256410256,2.0,eligible
+47-4041,Hazardous Materials Removal Workers,47,51710,49450.0,0.032258064516129,3.0,eligible
+47-4051,Highway Maintenance Workers,47,154960,50260.0,0.0,2.0,eligible
+47-4061,Rail-Track Laying and Maintenance Equipment Operators,47,19580,70070.0,0.0,2.0,eligible
+47-4071,Septic Tank Servicers and Sewer Pipe Cleaners,47,30650,49880.0,0.09375,1.0,eligible
+47-4090,Miscellaneous Construction and Related Workers,47,28380,49910.0,,,no_exact_exposure
+47-5011,"Derrick Operators, Oil and Gas",47,10590,58620.0,0.0,1.0,eligible
+47-5012,"Rotary Drill Operators, Oil and Gas",47,12600,67890.0,0.0263157894736842,2.0,eligible
+47-5013,"Service Unit Operators, Oil and Gas",47,43140,58160.0,0.1451612903225806,2.0,eligible
+47-5022,"Excavating and Loading Machine and Dragline Operators, Surface Mining",47,34480,57430.0,0.0,2.0,eligible
+47-5023,"Earth Drillers, Except Oil and Gas",47,19450,60190.0,0.1136363636363636,2.0,eligible
+47-5032,"Explosives Workers, Ordnance Handling Experts, and Blasters",47,5100,61390.0,0.1145833333333333,2.0,eligible
+47-5041,Continuous Mining Machine Operators,47,14000,61810.0,0.06,2.0,eligible
+47-5043,"Roof Bolters, Mining",47,2160,78540.0,0.0,2.0,eligible
+47-5044,"Loading and Moving Machine Operators, Underground Mining",47,5930,74500.0,0.0813953488372093,2.0,eligible
+47-5049,"Underground Mining Machine Operators, All Other",47,3180,70130.0,,,no_exact_exposure
+47-5051,"Rock Splitters, Quarry",47,3320,48740.0,0.0769230769230769,1.0,eligible
+47-5071,"Roustabouts, Oil and Gas",47,44970,46960.0,0.0,1.0,eligible
+47-5081,Helpers--Extraction Workers,47,6700,47730.0,0.0652173913043478,2.0,eligible
+47-5099,"Extraction Workers, All Other",47,5540,57010.0,,,no_exact_exposure
+49-1011,"First-Line Supervisors of Mechanics, Installers, and Repairers",49,617500,79860.0,0.2692307692307692,3.0,eligible
+49-2011,"Computer, Automated Teller, and Office Machine Repairers",49,65600,47810.0,0.2040816326530612,3.0,eligible
+49-2021,"Radio, Cellular, and Tower Equipment Installers and Repairers",49,11140,63520.0,0.0833333333333333,3.0,eligible
+49-2022,"Telecommunications Equipment Installers and Repairers, Except Line Installers",49,140920,63890.0,0.203125,3.0,eligible
+49-2091,Avionics Technicians,49,18830,82280.0,0.14,3.0,eligible
+49-2092,"Electric Motor, Power Tool, and Related Repairers",49,14450,56210.0,0.0192307692307692,3.0,eligible
+49-2093,"Electrical and Electronics Installers and Repairers, Transportation Equipment",49,6940,84890.0,0.16,3.0,eligible
+49-2094,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",49,65010,74090.0,0.282051282051282,3.0,eligible
+49-2095,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",49,20720,103020.0,0.16,3.0,eligible
+49-2096,"Electronic Equipment Installers and Repairers, Motor Vehicles",49,8550,48420.0,0.125,3.0,eligible
+49-2097,Audiovisual Equipment Installers and Repairers,49,19780,52600.0,0.0952380952380952,3.0,eligible
+49-2098,Security and Fire Alarm Systems Installers,49,86340,60070.0,0.1833333333333333,3.0,eligible
+49-3011,Aircraft Mechanics and Service Technicians,49,138090,79870.0,0.0597014925373134,3.0,eligible
+49-3021,Automotive Body and Related Repairers,49,149310,54890.0,0.0425531914893617,2.0,eligible
+49-3022,Automotive Glass Installers and Repairers,49,20310,47630.0,0.0,2.0,eligible
+49-3023,Automotive Service Technicians and Mechanics,49,704640,50620.0,0.0727272727272727,3.0,eligible
+49-3031,Bus and Truck Mechanics and Diesel Engine Specialists,49,289960,61770.0,0.0,3.0,eligible
+49-3041,Farm Equipment Mechanics and Service Technicians,49,37870,56550.0,0.173076923076923,3.0,eligible
+49-3042,"Mobile Heavy Equipment Mechanics, Except Engines",49,176600,65510.0,0.125,3.0,eligible
+49-3043,Rail Car Repairers,49,21350,67530.0,0.064516129032258,2.0,eligible
+49-3051,Motorboat Mechanics and Service Technicians,49,23220,57550.0,0.0384615384615384,3.0,eligible
+49-3052,Motorcycle Mechanics,49,13510,48580.0,0.0,3.0,eligible
+49-3053,Outdoor Power Equipment and Other Small Engine Mechanics,49,36060,47880.0,0.1071428571428571,2.0,eligible
+49-3091,Bicycle Repairers,49,12170,42780.0,0.0689655172413793,2.0,eligible
+49-3092,Recreational Vehicle Service Technicians,49,17430,52000.0,0.0909090909090909,2.0,eligible
+49-3093,Tire Repairers and Changers,49,108410,37710.0,0.0,2.0,eligible
+49-9011,Mechanical Door Repairers,49,27120,55720.0,0.0681818181818181,2.0,eligible
+49-9012,"Control and Valve Installers and Repairers, Except Mechanical Door",49,48240,74340.0,0.0714285714285714,3.0,eligible
+49-9021,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",49,409670,61010.0,0.1403508771929824,3.0,eligible
+49-9031,Home Appliance Repairers,49,32150,50990.0,0.109090909090909,2.0,eligible
+49-9041,Industrial Machinery Mechanics,49,439640,64520.0,0.1451612903225806,3.0,eligible
+49-9043,"Maintenance Workers, Machinery",49,60020,60850.0,0.1142857142857142,3.0,eligible
+49-9044,Millwrights,49,40330,65700.0,0.0434782608695652,2.0,eligible
+49-9045,"Refractory Materials Repairers, Except Brickmasons",49,1080,61290.0,0.0,2.0,eligible
+49-9051,Electrical Power-Line Installers and Repairers,49,131070,95320.0,0.0,2.0,eligible
+49-9052,Telecommunications Line Installers and Repairers,49,97720,74330.0,0.03125,2.0,eligible
+49-9061,Camera and Photographic Equipment Repairers,49,1650,52720.0,0.04,3.0,eligible
+49-9062,Medical Equipment Repairers,49,65990,61660.0,0.2727272727272727,3.0,eligible
+49-9063,Musical Instrument Repairers and Tuners,49,5380,46420.0,0.0,3.0,eligible
+49-9064,Watch and Clock Repairers,49,1310,67230.0,0.1666666666666666,3.0,eligible
+49-9069,"Precision Instrument and Equipment Repairers, All Other",49,9400,68990.0,,,no_exact_exposure
+49-9071,"Maintenance and Repair Workers, General",49,1529700,49590.0,0.0784313725490196,3.0,eligible
+49-9081,Wind Turbine Service Technicians,49,9980,64120.0,0.0434782608695652,3.0,eligible
+49-9091,"Coin, Vending, and Amusement Machine Servicers and Repairers",49,26410,47450.0,0.1964285714285714,2.0,eligible
+49-9092,Commercial Divers,49,3450,72990.0,0.0888888888888888,3.0,eligible
+49-9094,Locksmiths and Safe Repairers,49,15040,51320.0,0.08,2.0,eligible
+49-9095,Manufactured Building and Mobile Home Installers,49,3020,45990.0,0.1153846153846153,2.0,eligible
+49-9096,Riggers,49,22530,62640.0,0.037037037037037,2.0,eligible
+49-9097,Signal and Track Switch Repairers,49,8720,92460.0,0.0384615384615384,3.0,eligible
+49-9098,"Helpers--Installation, Maintenance, and Repair Workers",49,95580,39630.0,0.0,2.0,eligible
+49-9099,"Installation, Maintenance, and Repair Workers, All Other",49,176300,49230.0,,,no_exact_exposure
+51-1011,First-Line Supervisors of Production and Operating Workers,51,673430,74450.0,0.225,3.0,eligible
+51-2011,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",51,34020,65380.0,0.025,2.0,eligible
+51-2021,"Coil Winders, Tapers, and Finishers",51,12840,48220.0,0.1388888888888889,2.0,eligible
+51-2028,"Electrical, Electronic, and Electromechanical Assemblers, Except Coil Winders, Tapers, and Finishers",51,246970,45850.0,,,no_exact_exposure
+51-2031,Engine and Other Machine Assemblers,51,34000,53710.0,0.0,2.0,eligible
+51-2041,Structural Metal Fabricators and Fitters,51,52360,51330.0,0.0227272727272727,2.0,eligible
+51-2051,Fiberglass Laminators and Fabricators,51,16170,46880.0,0.0833333333333333,2.0,eligible
+51-2061,Timing Device Assemblers and Adjusters,51,250,62620.0,0.0,2.0,eligible
+51-2090,Miscellaneous Assemblers and Fabricators,51,1405030,44650.0,,,no_exact_exposure
+51-3011,Bakers,51,236200,37160.0,0.1176470588235294,2.0,eligible
+51-3021,Butchers and Meat Cutters,51,136430,40140.0,0.0263157894736842,2.0,eligible
+51-3022,"Meat, Poultry, and Fish Cutters and Trimmers",51,145700,38300.0,0.0,1.0,eligible
+51-3023,Slaughterers and Meat Packers,51,69950,40130.0,0.0,2.0,eligible
+51-3091,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",51,20370,44810.0,0.0666666666666666,2.0,eligible
+51-3092,Food Batchmakers,51,174520,42290.0,0.1538461538461538,2.0,eligible
+51-3093,Food Cooking Machine Operators and Tenders,51,31250,41590.0,0.032258064516129,2.0,eligible
+51-3099,"Food Processing Workers, All Other",51,65000,39680.0,,,no_exact_exposure
+51-4021,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",51,60840,47720.0,0.0833333333333333,2.0,eligible
+51-4022,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",51,8930,49030.0,0.0416666666666666,2.0,eligible
+51-4023,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",51,25250,50140.0,0.0735294117647058,2.0,eligible
+51-4031,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",51,171200,46330.0,0.02,2.0,eligible
+51-4032,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51,4680,49080.0,0.0,2.0,eligible
+51-4033,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51,67000,46550.0,0.064516129032258,2.0,eligible
+51-4034,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51,16710,50620.0,0.032258064516129,2.0,eligible
+51-4035,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",51,12460,52800.0,0.0689655172413793,2.0,eligible
+51-4041,Machinists,51,287050,58750.0,0.1326530612244897,3.0,eligible
+51-4051,Metal-Refining Furnace Operators and Tenders,51,16780,54430.0,0.0416666666666666,2.0,eligible
+51-4052,"Pourers and Casters, Metal",51,4560,51810.0,0.0,2.0,eligible
+51-4061,"Model Makers, Metal and Plastic",51,2610,63340.0,0.0967741935483871,3.0,eligible
+51-4062,"Patternmakers, Metal and Plastic",51,1470,58000.0,0.1304347826086956,3.0,eligible
+51-4071,Foundry Mold and Coremakers,51,12790,48110.0,0.0,2.0,eligible
+51-4072,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",51,150470,44350.0,0.0348837209302325,2.0,eligible
+51-4081,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51,124590,47180.0,0.141025641025641,2.0,eligible
+51-4111,Tool and Die Makers,51,56930,64050.0,0.109375,3.0,eligible
+51-4121,"Welders, Cutters, Solderers, and Brazers",51,416210,53750.0,0.0392156862745098,2.0,eligible
+51-4122,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",51,31600,47920.0,0.0568181818181818,2.0,eligible
+51-4191,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",51,14000,48750.0,0.0588235294117647,2.0,eligible
+51-4192,"Layout Workers, Metal and Plastic",51,5970,63870.0,0.1521739130434782,2.0,eligible
+51-4193,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",51,32410,43960.0,0.0416666666666666,2.0,eligible
+51-4194,"Tool Grinders, Filers, and Sharpeners",51,5600,50060.0,0.0,2.0,eligible
+51-4199,"Metal Workers and Plastic Workers, All Other",51,15900,45950.0,,,no_exact_exposure
+51-5111,Prepress Technicians and Workers,51,23840,48690.0,0.109375,3.0,eligible
+51-5112,Printing Press Operators,51,144260,45780.0,0.125,2.0,eligible
+51-5113,Print Binding and Finishing Workers,51,33180,42290.0,0.0641025641025641,2.0,eligible
+51-6011,Laundry and Dry-Cleaning Workers,51,198040,34890.0,0.05,1.0,eligible
+51-6021,"Pressers, Textile, Garment, and Related Materials",51,26120,35060.0,0.0208333333333333,1.0,eligible
+51-6031,Sewing Machine Operators,51,104880,36670.0,0.0232558139534883,1.0,eligible
+51-6041,Shoe and Leather Workers and Repairers,51,7450,37800.0,0.0588235294117647,2.0,eligible
+51-6042,Shoe Machine Operators and Tenders,51,3280,35650.0,0.0217391304347826,2.0,eligible
+51-6051,"Sewers, Hand",51,2190,36480.0,0.0416666666666666,1.0,eligible
+51-6052,"Tailors, Dressmakers, and Custom Sewers",51,13920,41640.0,0.0681818181818181,2.0,eligible
+51-6061,Textile Bleaching and Dyeing Machine Operators and Tenders,51,5310,38180.0,0.1184210526315789,2.0,eligible
+51-6062,"Textile Cutting Machine Setters, Operators, and Tenders",51,9000,38760.0,0.1428571428571428,2.0,eligible
+51-6063,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",51,13030,39530.0,0.125,2.0,eligible
+51-6064,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",51,22020,38670.0,0.0714285714285714,2.0,eligible
+51-6091,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",51,12850,46350.0,0.0862068965517241,2.0,eligible
+51-6092,Fabric and Apparel Patternmakers,51,2950,62750.0,0.1875,3.0,eligible
+51-6093,Upholsterers,51,20140,46340.0,0.088235294117647,2.0,eligible
+51-6099,"Textile, Apparel, and Furnishings Workers, All Other",51,13530,37280.0,,,no_exact_exposure
+51-7011,Cabinetmakers and Bench Carpenters,51,77170,46680.0,0.0441176470588235,2.0,eligible
+51-7021,Furniture Finishers,51,14480,44540.0,0.0714285714285714,2.0,eligible
+51-7031,"Model Makers, Wood",51,280,56550.0,0.1538461538461538,3.0,eligible
+51-7032,"Patternmakers, Wood",51,220,49630.0,0.282051282051282,3.0,eligible
+51-7041,"Sawing Machine Setters, Operators, and Tenders, Wood",51,40850,42770.0,0.0147058823529411,2.0,eligible
+51-7042,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",51,61420,43380.0,0.0326086956521739,2.0,eligible
+51-7099,"Woodworkers, All Other",51,5490,44530.0,,,no_exact_exposure
+51-8011,Nuclear Power Reactor Operators,51,5150,122890.0,0.1212121212121212,3.0,eligible
+51-8012,Power Distributors and Dispatchers,51,8520,106730.0,0.2499999999999999,3.0,eligible
+51-8013,Power Plant Operators,51,29320,102040.0,0.1111111111111111,2.0,eligible
+51-8021,Stationary Engineers and Boiler Operators,51,28250,78620.0,0.1046511627906976,3.0,eligible
+51-8031,Water and Wastewater Treatment Plant and System Operators,51,128490,60020.0,0.125,2.0,eligible
+51-8091,Chemical Plant and System Operators,51,16610,78120.0,0.1515151515151515,2.0,eligible
+51-8092,Gas Plant Operators,51,18030,87820.0,0.078125,2.0,eligible
+51-8093,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",51,33160,96710.0,0.1707317073170731,2.0,eligible
+51-8099,"Plant and System Operators, All Other",51,14080,62470.0,,,no_exact_exposure
+51-9011,Chemical Equipment Operators and Tenders,51,139630,58040.0,0.0652173913043478,2.0,eligible
+51-9012,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",51,60100,51610.0,0.0857142857142857,2.0,eligible
+51-9021,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",51,26000,48540.0,0.081081081081081,2.0,eligible
+51-9022,"Grinding and Polishing Workers, Hand",51,10510,42660.0,0.0357142857142857,2.0,eligible
+51-9023,"Mixing and Blending Machine Setters, Operators, and Tenders",51,94920,48990.0,0.0833333333333333,2.0,eligible
+51-9031,"Cutters and Trimmers, Hand",51,6060,38020.0,0.0,1.0,eligible
+51-9032,"Cutting and Slicing Machine Setters, Operators, and Tenders",51,44980,46570.0,0.0568181818181818,2.0,eligible
+51-9041,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",51,58770,45760.0,0.075,2.0,eligible
+51-9051,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",51,14280,48040.0,0.04,2.0,eligible
+51-9061,"Inspectors, Testers, Sorters, Samplers, and Weighers",51,597370,48570.0,0.1770833333333333,2.0,eligible
+51-9071,Jewelers and Precious Stone and Metal Workers,51,22440,52540.0,0.125,3.0,eligible
+51-9081,Dental Laboratory Technicians,51,34410,49610.0,0.0416666666666666,2.0,eligible
+51-9082,Medical Appliance Technicians,51,11280,48030.0,0.1034482758620689,3.0,eligible
+51-9083,Ophthalmic Laboratory Technicians,51,18660,39460.0,0.0625,2.0,eligible
+51-9111,Packaging and Filling Machine Operators and Tenders,51,379060,43220.0,0.075,2.0,eligible
+51-9123,"Painting, Coating, and Decorating Workers",51,7940,41600.0,0.0294117647058823,1.0,eligible
+51-9124,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",51,158740,48250.0,0.0108695652173913,2.0,eligible
+51-9141,Semiconductor Processing Technicians,51,31460,51430.0,0.0625,2.0,eligible
+51-9151,Photographic Process Workers and Processing Machine Operators,51,4800,40610.0,0.17,2.0,eligible
+51-9161,Computer Numerically Controlled Tool Operators,51,169450,50690.0,0.18,2.0,eligible
+51-9162,Computer Numerically Controlled Tool Programmers,51,28500,68120.0,0.3571428571428571,2.0,eligible
+51-9191,Adhesive Bonding Machine Operators and Tenders,51,11500,46460.0,0.0,2.0,eligible
+51-9192,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",51,14760,43530.0,0.0526315789473684,2.0,eligible
+51-9193,Cooling and Freezing Equipment Operators and Tenders,51,6900,41330.0,0.04,2.0,eligible
+51-9194,Etchers and Engravers,51,7750,43310.0,0.0303030303030303,2.0,eligible
+51-9195,"Molders, Shapers, and Casters, Except Metal and Plastic",51,33190,46170.0,0.0172413793103448,2.0,eligible
+51-9196,"Paper Goods Machine Setters, Operators, and Tenders",51,96130,50270.0,0.0263157894736842,2.0,eligible
+51-9197,Tire Builders,51,20770,57390.0,0.0,2.0,eligible
+51-9198,Helpers--Production Workers,51,165700,39070.0,0.0555555555555555,2.0,eligible
+51-9199,"Production Workers, All Other",51,251700,40110.0,,,no_exact_exposure
+53-1041,Aircraft Cargo Handling Supervisors,53,9760,58170.0,0.0,2.0,eligible
+53-1047,"First-Line Supervisors of Transportation and Material Moving Workers, Except Aircraft Cargo Handling Supervisors",53,623640,62890.0,,,no_exact_exposure
+53-2011,"Airline Pilots, Copilots, and Flight Engineers",53,103560,232140.0,0.2272727272727273,4.0,eligible
+53-2012,Commercial Pilots,53,47630,123220.0,0.2159090909090909,3.0,eligible
+53-2021,Air Traffic Controllers,53,22510,148080.0,0.3068181818181818,3.0,eligible
+53-2022,Airfield Operations Specialists,53,15190,56850.0,0.3292682926829268,3.0,eligible
+53-2031,Flight Attendants,53,131650,63580.0,0.1458333333333333,2.0,eligible
+53-3011,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",53,12630,35450.0,0.0454545454545454,2.0,eligible
+53-3031,Driver/Sales Workers,53,409180,38770.0,0.1388888888888889,2.0,eligible
+53-3032,Heavy and Tractor-Trailer Truck Drivers,53,2062040,58640.0,0.173076923076923,2.0,eligible
+53-3033,Light Truck Drivers,53,983300,44860.0,0.25,2.0,eligible
+53-3051,"Bus Drivers, School",53,402930,47920.0,0.1764705882352941,2.0,eligible
+53-3052,"Bus Drivers, Transit and Intercity",53,159240,59050.0,0.1666666666666666,2.0,eligible
+53-3053,Shuttle Drivers and Chauffeurs,53,248530,37290.0,0.173076923076923,2.0,eligible
+53-3054,Taxi Drivers,53,41050,42100.0,0.25,2.0,eligible
+53-3099,"Motor Vehicle Operators, All Other",53,46880,37180.0,,,no_exact_exposure
+53-4011,Locomotive Engineers,53,33470,81410.0,0.2321428571428571,2.0,eligible
+53-4013,"Rail Yard Engineers, Dinkey Operators, and Hostlers",53,3920,60600.0,0.0568181818181818,2.0,eligible
+53-4022,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",53,12400,68840.0,0.0416666666666666,2.0,eligible
+53-4031,Railroad Conductors and Yardmasters,53,46440,78000.0,0.2083333333333333,2.0,eligible
+53-4041,Subway and Streetcar Operators,53,10200,86380.0,0.2045454545454545,2.0,eligible
+53-4099,"Rail Transportation Workers, All Other",53,1120,56360.0,,,no_exact_exposure
+53-5011,Sailors and Marine Oilers,53,31670,51520.0,0.0106382978723404,2.0,eligible
+53-5021,"Captains, Mates, and Pilots of Water Vessels",53,36850,92460.0,0.209090909090909,3.0,eligible
+53-5022,Motorboat Operators,53,2480,47520.0,0.1290322580645161,2.0,eligible
+53-5031,Ship Engineers,53,8400,109530.0,0.140625,3.0,eligible
+53-6011,Bridge and Lock Tenders,53,3040,57700.0,0.1607142857142857,2.0,eligible
+53-6021,Parking Attendants,53,137880,35150.0,0.125,2.0,eligible
+53-6031,Automotive and Watercraft Service Attendants,53,102010,35670.0,0.0652173913043478,2.0,eligible
+53-6032,Aircraft Service Attendants,53,31300,40450.0,0.1111111111111111,2.0,eligible
+53-6041,Traffic Technicians,53,7860,59090.0,0.3888888888888888,3.0,eligible
+53-6051,Transportation Inspectors,53,24500,92100.0,0.3181818181818182,4.0,eligible
+53-6061,Passenger Attendants,53,27110,37720.0,0.1388888888888889,2.0,eligible
+53-6099,"Transportation Workers, All Other",53,13550,45650.0,,,no_exact_exposure
+53-7011,Conveyor Operators and Tenders,53,22930,42420.0,0.1379310344827586,1.0,eligible
+53-7021,Crane and Tower Operators,53,42890,68080.0,0.0263157894736842,3.0,eligible
+53-7031,Dredge Operators,53,1040,49640.0,0.0,2.0,eligible
+53-7041,Hoist and Winch Operators,53,2600,56450.0,0.0952380952380952,2.0,eligible
+53-7051,Industrial Truck and Tractor Operators,53,774420,46420.0,0.03125,2.0,eligible
+53-7061,Cleaners of Vehicles and Equipment,53,380430,35830.0,0.0,2.0,eligible
+53-7062,"Laborers and Freight, Stock, and Material Movers, Hand",53,2950280,40240.0,0.06,2.0,eligible
+53-7063,Machine Feeders and Offbearers,53,42330,41220.0,0.0909090909090909,2.0,eligible
+53-7064,"Packers and Packagers, Hand",53,559820,36280.0,0.1,2.0,eligible
+53-7065,Stockers and Order Fillers,53,2833810,37330.0,0.1909090909090909,2.0,eligible
+53-7071,Gas Compressor and Gas Pumping Station Operators,53,3510,77320.0,0.0769230769230769,2.0,eligible
+53-7072,"Pump Operators, Except Wellhead Pumpers",53,9780,61770.0,0.1666666666666666,2.0,eligible
+53-7073,Wellhead Pumpers,53,17990,69960.0,0.0,2.0,eligible
+53-7081,Refuse and Recyclable Material Collectors,53,147240,49690.0,0.2321428571428571,2.0,eligible
+53-7121,"Tank Car, Truck, and Ship Loaders",53,10700,58870.0,0.125,2.0,eligible
+53-7199,"Material Moving Workers, All Other",53,23480,41800.0,,,no_exact_exposure

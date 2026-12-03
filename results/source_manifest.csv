@@ -1,0 +1,4 @@
+file,url,sha256
+exposure.csv,https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/occ_level.csv,40c74f53de40aec91c0017d80690cbba915f83a8bb414bcf2f884692f1749acb
+wages.zip,https://www.bls.gov/oes/special-requests/oesm25nat.zip,b5855a37f3e03e779f6fbf173d3bbc94aeeff33426aef32fa95ce6d025bab1af
+jobzones.zip,https://www.onetcenter.org/dl_files/database/db_30_0_text.zip,b7388aadeb3edef2a59fd292ac4e9b72d3e9266c65a136b7b8cc42b23003ce5a
